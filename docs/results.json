@@ -1,0 +1,170 @@
+{
+  "config": {
+    "n_fft": 1024,
+    "n_active_subcarriers": 180,
+    "signal_bw_mhz": 100.0,
+    "fs_mhz": 500.0,
+    "osr": 5.0,
+    "modulation": "64-QAM",
+    "nominal_ibo_db": 11.0,
+    "papr_raw_db": 9.61,
+    "seed": 42
+  },
+  "main_comparison": {
+    "No DPD": {
+      "n_coeffs": 0,
+      "adj_lower_dbc": -36.23,
+      "adj_upper_dbc": -33.0,
+      "adj_worst_dbc": -33.0,
+      "alt_worst_dbc": -66.88,
+      "evm_pct": 5.11,
+      "nmse_db": -24.56
+    },
+    "Memoryless (K=5)": {
+      "n_coeffs": 3,
+      "adj_lower_dbc": -46.6,
+      "adj_upper_dbc": -46.69,
+      "adj_worst_dbc": -46.6,
+      "alt_worst_dbc": -66.51,
+      "evm_pct": 3.17,
+      "nmse_db": -29.87
+    },
+    "MP (K=5, M=2)": {
+      "n_coeffs": 9,
+      "adj_lower_dbc": -54.59,
+      "adj_upper_dbc": -54.62,
+      "adj_worst_dbc": -54.59,
+      "alt_worst_dbc": -65.75,
+      "evm_pct": 0.57,
+      "nmse_db": -46.69
+    },
+    "GMP (K=5, M=2, L=1)": {
+      "n_coeffs": 21,
+      "adj_lower_dbc": -55.91,
+      "adj_upper_dbc": -57.1,
+      "adj_worst_dbc": -55.91,
+      "alt_worst_dbc": -66.8,
+      "evm_pct": 0.48,
+      "nmse_db": -49.87
+    },
+    "GMP (K=7, M=3, L=1)": {
+      "n_coeffs": 40,
+      "adj_lower_dbc": -60.62,
+      "adj_upper_dbc": -59.6,
+      "adj_worst_dbc": -59.6,
+      "alt_worst_dbc": -68.83,
+      "evm_pct": 0.45,
+      "nmse_db": -53.52
+    }
+  },
+  "cfr_plus_gmp7": {
+    "clip_db": 7.5,
+    "ibo_db": 9.0,
+    "papr_before_db": 9.61,
+    "papr_after_db": 8.45,
+    "adj_lower_dbc": -45.41,
+    "adj_upper_dbc": -45.09,
+    "adj_worst_dbc": -45.09,
+    "alt_worst_dbc": -51.69,
+    "evm_pct": 1.23,
+    "nmse_db": -36.73
+  },
+  "thermal_drift_40c": {
+    "no_dpd_warm": {
+      "adj_lower_dbc": -33.13,
+      "adj_upper_dbc": -29.75,
+      "adj_worst_dbc": -29.75,
+      "alt_worst_dbc": -63.07,
+      "evm_pct": 6.94,
+      "nmse_db": -21.75
+    },
+    "static_gmp7_warm": {
+      "adj_lower_dbc": -41.68,
+      "adj_upper_dbc": -39.28,
+      "adj_worst_dbc": -39.28,
+      "alt_worst_dbc": -64.85,
+      "evm_pct": 2.18,
+      "nmse_db": -31.65
+    },
+    "adapted_gmp7_warm": {
+      "adj_lower_dbc": -51.05,
+      "adj_upper_dbc": -49.85,
+      "adj_worst_dbc": -49.85,
+      "alt_worst_dbc": -58.91,
+      "evm_pct": 0.6,
+      "nmse_db": -43.69
+    }
+  },
+  "ibo_sweep_aclr_dbc": {
+    "ibo_db": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "No DPD": [
+      -22.27,
+      -23.95,
+      -25.69,
+      -27.49,
+      -29.31,
+      -31.15,
+      -33.0
+    ],
+    "Memoryless (K=5)": [
+      -27.71,
+      -26.9,
+      -28.24,
+      -30.35,
+      -35.29,
+      -41.73,
+      -46.6
+    ],
+    "MP (K=5, M=2)": [
+      -27.79,
+      -24.87,
+      -28.66,
+      -29.61,
+      -36.12,
+      -46.17,
+      -54.59
+    ],
+    "GMP (K=7, M=3, L=1)": [
+      -19.56,
+      -30.75,
+      -31.4,
+      -31.32,
+      -35.49,
+      -44.97,
+      -59.6
+    ]
+  },
+  "fixed_point_vlsi_gmp7": {
+    "bits": [
+      8,
+      10,
+      12,
+      14,
+      16
+    ],
+    "aclr_worst_dbc": [
+      -49.13,
+      -57.83,
+      -59.56,
+      -59.59,
+      -59.59
+    ],
+    "evm_pct": [
+      1.53,
+      0.56,
+      0.46,
+      0.45,
+      0.45
+    ],
+    "fp64_aclr_dbc": -59.6,
+    "fp64_evm_pct": 0.45
+  }
+}

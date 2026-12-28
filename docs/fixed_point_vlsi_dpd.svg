@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="450" viewBox="0 0 840 450" font-family="Inter, Segoe UI, Arial, sans-serif">
+<rect width="840" height="450" fill="#0d1117" rx="12"/>
+<text x="36" y="34" fill="#e6edf3" font-size="18" font-weight="700">VLSI DFE Coefficient Precision: Fixed-Point Bit-Width vs. ACLR</text>
+<text x="36" y="54" fill="#8b949e" font-size="12">GMP (K=7, M=3, L=1), 40 complex coefficients | Signed INTb I/Q quantization</text>
+<rect x="74" y="82" width="732" height="306" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+<line x1="74" y1="388.00" x2="806" y2="388.00" stroke="#30363d" stroke-dasharray="4 4" stroke-width="1"/>
+<text x="64" y="392.00" fill="#8b949e" font-size="11" text-anchor="end">-70</text>
+<line x1="74" y1="326.80" x2="806" y2="326.80" stroke="#30363d" stroke-dasharray="4 4" stroke-width="1"/>
+<text x="64" y="330.80" fill="#8b949e" font-size="11" text-anchor="end">-60</text>
+<line x1="74" y1="265.60" x2="806" y2="265.60" stroke="#30363d" stroke-dasharray="4 4" stroke-width="1"/>
+<text x="64" y="269.60" fill="#8b949e" font-size="11" text-anchor="end">-50</text>
+<line x1="74" y1="235.00" x2="806" y2="235.00" stroke="#30363d" stroke-dasharray="4 4" stroke-width="1"/>
+<text x="64" y="239.00" fill="#8b949e" font-size="11" text-anchor="end">-45</text>
+<line x1="74" y1="204.40" x2="806" y2="204.40" stroke="#30363d" stroke-dasharray="4 4" stroke-width="1"/>
+<text x="64" y="208.40" fill="#8b949e" font-size="11" text-anchor="end">-40</text>
+<line x1="74" y1="143.20" x2="806" y2="143.20" stroke="#30363d" stroke-dasharray="4 4" stroke-width="1"/>
+<text x="64" y="147.20" fill="#8b949e" font-size="11" text-anchor="end">-30</text>
+<line x1="74" y1="82.00" x2="806" y2="82.00" stroke="#30363d" stroke-dasharray="4 4" stroke-width="1"/>
+<text x="64" y="86.00" fill="#8b949e" font-size="11" text-anchor="end">-20</text>
+<line x1="74.00" y1="82" x2="74.00" y2="388" stroke="#30363d" stroke-dasharray="3 6" stroke-width="0.8"/>
+<text x="74.00" y="408" fill="#8b949e" font-size="11" text-anchor="middle">INT8</text>
+<line x1="257.00" y1="82" x2="257.00" y2="388" stroke="#30363d" stroke-dasharray="3 6" stroke-width="0.8"/>
+<text x="257.00" y="408" fill="#8b949e" font-size="11" text-anchor="middle">INT10</text>
+<line x1="440.00" y1="82" x2="440.00" y2="388" stroke="#30363d" stroke-dasharray="3 6" stroke-width="0.8"/>
+<text x="440.00" y="408" fill="#8b949e" font-size="11" text-anchor="middle">INT12</text>
+<line x1="623.00" y1="82" x2="623.00" y2="388" stroke="#30363d" stroke-dasharray="3 6" stroke-width="0.8"/>
+<text x="623.00" y="408" fill="#8b949e" font-size="11" text-anchor="middle">INT14</text>
+<line x1="806.00" y1="82" x2="806.00" y2="388" stroke="#30363d" stroke-dasharray="3 6" stroke-width="0.8"/>
+<text x="806.00" y="408" fill="#8b949e" font-size="11" text-anchor="middle">INT16</text>
+<line x1="74" y1="235.00" x2="806" y2="235.00" stroke="#ff7b72" stroke-dasharray="6 4" stroke-width="1.6"/>
+<text x="82" y="229.00" fill="#ff7b72" font-size="10.5" font-weight="600">3GPP TS 38.104 limit (-45 dBc)</text>
+<text x="440.0" y="432" fill="#e6edf3" font-size="12" font-weight="600" text-anchor="middle">Coefficient Bit-Width (bits, signed I/Q)</text>
+<text x="22" y="235.0" fill="#e6edf3" font-size="12" font-weight="600" text-anchor="middle" transform="rotate(-90 22 235.0)">Worst Adjacent ACLR (dBc)</text>
+<polyline fill="none" stroke="#58a6ff" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4" points="74.00,324.35 257.00,324.35 440.00,324.35 623.00,324.35 806.00,324.35"/>
+<polyline fill="none" stroke="#3fb950" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" points="74.00,260.28 257.00,313.52 440.00,324.11 623.00,324.29 806.00,324.29"/>
+<circle cx="74.00" cy="260.28" r="3.8" fill="#3fb950" stroke="#0d1117" stroke-width="1.2"/>
+<circle cx="257.00" cy="313.52" r="3.8" fill="#3fb950" stroke="#0d1117" stroke-width="1.2"/>
+<circle cx="440.00" cy="324.11" r="3.8" fill="#3fb950" stroke="#0d1117" stroke-width="1.2"/>
+<circle cx="623.00" cy="324.29" r="3.8" fill="#3fb950" stroke="#0d1117" stroke-width="1.2"/>
+<circle cx="806.00" cy="324.29" r="3.8" fill="#3fb950" stroke="#0d1117" stroke-width="1.2"/>
+<rect x="564.0" y="94.0" width="230.0" height="54.0" fill="#0d1117" fill-opacity="0.90" stroke="#30363d" stroke-width="1" rx="6"/>
+<line x1="574.0" y1="108.0" x2="594.0" y2="108.0" stroke="#58a6ff" stroke-width="2.6" stroke-dasharray="5 4"/>
+<text x="602.0" y="112.0" fill="#e6edf3" font-size="11">FP64 Reference (-59.6 dBc)</text>
+<line x1="574.0" y1="128.0" x2="594.0" y2="128.0" stroke="#3fb950" stroke-width="2.6"/>
+<text x="602.0" y="132.0" fill="#e6edf3" font-size="11">Fixed-Point INTb GMP</text>
+</svg>

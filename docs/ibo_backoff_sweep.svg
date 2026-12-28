@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="450" viewBox="0 0 840 450" font-family="Inter, Segoe UI, Arial, sans-serif">
+<rect width="840" height="450" fill="#0d1117" rx="12"/>
+<text x="36" y="34" fill="#e6edf3" font-size="18" font-weight="700">Worst-Case ACLR vs. GaN PA Input Backoff (Efficiency Trade-Off)</text>
+<text x="36" y="54" fill="#8b949e" font-size="12">Driving the PA harder (lower IBO) improves efficiency; GMP stays below -45 dBc at much lower backoff</text>
+<rect x="74" y="82" width="732" height="306" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+<line x1="74" y1="388.00" x2="806" y2="388.00" stroke="#30363d" stroke-dasharray="4 4" stroke-width="1"/>
+<text x="64" y="392.00" fill="#8b949e" font-size="11" text-anchor="end">-70</text>
+<line x1="74" y1="329.15" x2="806" y2="329.15" stroke="#30363d" stroke-dasharray="4 4" stroke-width="1"/>
+<text x="64" y="333.15" fill="#8b949e" font-size="11" text-anchor="end">-60</text>
+<line x1="74" y1="270.31" x2="806" y2="270.31" stroke="#30363d" stroke-dasharray="4 4" stroke-width="1"/>
+<text x="64" y="274.31" fill="#8b949e" font-size="11" text-anchor="end">-50</text>
+<line x1="74" y1="240.88" x2="806" y2="240.88" stroke="#30363d" stroke-dasharray="4 4" stroke-width="1"/>
+<text x="64" y="244.88" fill="#8b949e" font-size="11" text-anchor="end">-45</text>
+<line x1="74" y1="211.46" x2="806" y2="211.46" stroke="#30363d" stroke-dasharray="4 4" stroke-width="1"/>
+<text x="64" y="215.46" fill="#8b949e" font-size="11" text-anchor="end">-40</text>
+<line x1="74" y1="152.62" x2="806" y2="152.62" stroke="#30363d" stroke-dasharray="4 4" stroke-width="1"/>
+<text x="64" y="156.62" fill="#8b949e" font-size="11" text-anchor="end">-30</text>
+<line x1="74" y1="93.77" x2="806" y2="93.77" stroke="#30363d" stroke-dasharray="4 4" stroke-width="1"/>
+<text x="64" y="97.77" fill="#8b949e" font-size="11" text-anchor="end">-20</text>
+<line x1="74.00" y1="82" x2="74.00" y2="388" stroke="#30363d" stroke-dasharray="3 6" stroke-width="0.8"/>
+<text x="74.00" y="408" fill="#8b949e" font-size="11" text-anchor="middle">5 dB</text>
+<line x1="196.00" y1="82" x2="196.00" y2="388" stroke="#30363d" stroke-dasharray="3 6" stroke-width="0.8"/>
+<text x="196.00" y="408" fill="#8b949e" font-size="11" text-anchor="middle">6 dB</text>
+<line x1="318.00" y1="82" x2="318.00" y2="388" stroke="#30363d" stroke-dasharray="3 6" stroke-width="0.8"/>
+<text x="318.00" y="408" fill="#8b949e" font-size="11" text-anchor="middle">7 dB</text>
+<line x1="440.00" y1="82" x2="440.00" y2="388" stroke="#30363d" stroke-dasharray="3 6" stroke-width="0.8"/>
+<text x="440.00" y="408" fill="#8b949e" font-size="11" text-anchor="middle">8 dB</text>
+<line x1="562.00" y1="82" x2="562.00" y2="388" stroke="#30363d" stroke-dasharray="3 6" stroke-width="0.8"/>
+<text x="562.00" y="408" fill="#8b949e" font-size="11" text-anchor="middle">9 dB</text>
+<line x1="684.00" y1="82" x2="684.00" y2="388" stroke="#30363d" stroke-dasharray="3 6" stroke-width="0.8"/>
+<text x="684.00" y="408" fill="#8b949e" font-size="11" text-anchor="middle">10 dB</text>
+<line x1="806.00" y1="82" x2="806.00" y2="388" stroke="#30363d" stroke-dasharray="3 6" stroke-width="0.8"/>
+<text x="806.00" y="408" fill="#8b949e" font-size="11" text-anchor="middle">11 dB</text>
+<line x1="74" y1="240.88" x2="806" y2="240.88" stroke="#ff7b72" stroke-dasharray="6 4" stroke-width="1.6"/>
+<text x="82" y="234.88" fill="#ff7b72" font-size="10.5" font-weight="600">3GPP TS 38.104 limit (-45 dBc)</text>
+<text x="440.0" y="432" fill="#e6edf3" font-size="12" font-weight="600" text-anchor="middle">PA Input Backoff IBO (dB below V_sat)</text>
+<text x="22" y="235.0" fill="#e6edf3" font-size="12" font-weight="600" text-anchor="middle" transform="rotate(-90 22 235.0)">Worst Adjacent ACLR (dBc)</text>
+<polyline fill="none" stroke="#f85149" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" points="74.00,107.13 196.00,117.01 318.00,127.25 440.00,137.84 562.00,148.56 684.00,159.38 806.00,170.27"/>
+<circle cx="74.00" cy="107.13" r="3.8" fill="#f85149" stroke="#0d1117" stroke-width="1.2"/>
+<circle cx="196.00" cy="117.01" r="3.8" fill="#f85149" stroke="#0d1117" stroke-width="1.2"/>
+<circle cx="318.00" cy="127.25" r="3.8" fill="#f85149" stroke="#0d1117" stroke-width="1.2"/>
+<circle cx="440.00" cy="137.84" r="3.8" fill="#f85149" stroke="#0d1117" stroke-width="1.2"/>
+<circle cx="562.00" cy="148.56" r="3.8" fill="#f85149" stroke="#0d1117" stroke-width="1.2"/>
+<circle cx="684.00" cy="159.38" r="3.8" fill="#f85149" stroke="#0d1117" stroke-width="1.2"/>
+<circle cx="806.00" cy="170.27" r="3.8" fill="#f85149" stroke="#0d1117" stroke-width="1.2"/>
+<polyline fill="none" stroke="#f78166" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" points="74.00,139.14 196.00,134.37 318.00,142.26 440.00,154.68 562.00,183.75 684.00,221.64 806.00,250.30"/>
+<circle cx="74.00" cy="139.14" r="3.8" fill="#f78166" stroke="#0d1117" stroke-width="1.2"/>
+<circle cx="196.00" cy="134.37" r="3.8" fill="#f78166" stroke="#0d1117" stroke-width="1.2"/>
+<circle cx="318.00" cy="142.26" r="3.8" fill="#f78166" stroke="#0d1117" stroke-width="1.2"/>
+<circle cx="440.00" cy="154.68" r="3.8" fill="#f78166" stroke="#0d1117" stroke-width="1.2"/>
+<circle cx="562.00" cy="183.75" r="3.8" fill="#f78166" stroke="#0d1117" stroke-width="1.2"/>
+<circle cx="684.00" cy="221.64" r="3.8" fill="#f78166" stroke="#0d1117" stroke-width="1.2"/>
+<circle cx="806.00" cy="250.30" r="3.8" fill="#f78166" stroke="#0d1117" stroke-width="1.2"/>
+<polyline fill="none" stroke="#d29922" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" points="74.00,139.61 196.00,122.43 318.00,144.73 440.00,150.32 562.00,188.63 684.00,247.77 806.00,297.32"/>
+<circle cx="74.00" cy="139.61" r="3.8" fill="#d29922" stroke="#0d1117" stroke-width="1.2"/>
+<circle cx="196.00" cy="122.43" r="3.8" fill="#d29922" stroke="#0d1117" stroke-width="1.2"/>
+<circle cx="318.00" cy="144.73" r="3.8" fill="#d29922" stroke="#0d1117" stroke-width="1.2"/>
+<circle cx="440.00" cy="150.32" r="3.8" fill="#d29922" stroke="#0d1117" stroke-width="1.2"/>
+<circle cx="562.00" cy="188.63" r="3.8" fill="#d29922" stroke="#0d1117" stroke-width="1.2"/>
+<circle cx="684.00" cy="247.77" r="3.8" fill="#d29922" stroke="#0d1117" stroke-width="1.2"/>
+<circle cx="806.00" cy="297.32" r="3.8" fill="#d29922" stroke="#0d1117" stroke-width="1.2"/>
+<polyline fill="none" stroke="#a371f7" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" points="74.00,91.18 196.00,157.03 318.00,160.85 440.00,160.38 562.00,184.92 684.00,240.71 806.00,326.80"/>
+<circle cx="74.00" cy="91.18" r="3.8" fill="#a371f7" stroke="#0d1117" stroke-width="1.2"/>
+<circle cx="196.00" cy="157.03" r="3.8" fill="#a371f7" stroke="#0d1117" stroke-width="1.2"/>
+<circle cx="318.00" cy="160.85" r="3.8" fill="#a371f7" stroke="#0d1117" stroke-width="1.2"/>
+<circle cx="440.00" cy="160.38" r="3.8" fill="#a371f7" stroke="#0d1117" stroke-width="1.2"/>
+<circle cx="562.00" cy="184.92" r="3.8" fill="#a371f7" stroke="#0d1117" stroke-width="1.2"/>
+<circle cx="684.00" cy="240.71" r="3.8" fill="#a371f7" stroke="#0d1117" stroke-width="1.2"/>
+<circle cx="806.00" cy="326.80" r="3.8" fill="#a371f7" stroke="#0d1117" stroke-width="1.2"/>
+<rect x="86.0" y="282.0" width="181.0" height="94.0" fill="#0d1117" fill-opacity="0.90" stroke="#30363d" stroke-width="1" rx="6"/>
+<line x1="96.0" y1="296.0" x2="116.0" y2="296.0" stroke="#f85149" stroke-width="2.6"/>
+<text x="124.0" y="300.0" fill="#e6edf3" font-size="11">No DPD</text>
+<line x1="96.0" y1="316.0" x2="116.0" y2="316.0" stroke="#f78166" stroke-width="2.6"/>
+<text x="124.0" y="320.0" fill="#e6edf3" font-size="11">Memoryless (K=5)</text>
+<line x1="96.0" y1="336.0" x2="116.0" y2="336.0" stroke="#d29922" stroke-width="2.6"/>
+<text x="124.0" y="340.0" fill="#e6edf3" font-size="11">MP (K=5, M=2)</text>
+<line x1="96.0" y1="356.0" x2="116.0" y2="356.0" stroke="#a371f7" stroke-width="2.6"/>
+<text x="124.0" y="360.0" fill="#e6edf3" font-size="11">GMP (K=7, M=3, L=1)</text>
+</svg>
